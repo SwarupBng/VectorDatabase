@@ -1,0 +1,12 @@
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\controller\VectorController.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\VectorDBApplication.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\model\DocItem.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\service\BruteForce.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\service\OllamaClient.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\distance\DistanceFunctions.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\service\HNSW.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\service\VectorDBService.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\model\VectorItem.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\service\KDTree.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\service\DocumentDBService.java
+C:\Users\Swarup\OneDrive\Desktop\VS Code Programs\vectordb\src\main\java\com\vectordb\service\TextChunker.java
